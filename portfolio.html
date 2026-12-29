@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | SND Impressions</title>
+  <meta name="description" content="Explore SND Impressions demonstration portfolio across corporate gifting, print production, branding, and merchandising." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-logo__mark">S</span><span class="brand-logo__text">SND <span>IMPRESSIONS</span></span></a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item nav-item--has-mega"><a href="corporate-printing.html" class="nav-link">Solutions</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="portfolio.html" class="nav-link is-active">Portfolio</a></li>
+          <li class="nav-item"><a href="clients.html" class="nav-link">Our Clients</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="request-quote.html" class="btn btn--primary btn--sm">Request a Quote</a>
+      </nav>
+      <button type="button" class="mobile-toggle" aria-label="Open Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs"><a href="index.html">Home</a><span class="breadcrumbs__sep">/</span><span>Portfolio</span></nav>
+        <h1>Visual Capabilities Showcase</h1>
+        <p class="page-hero__desc">Demonstration imagery illustrating our capabilities across corporate gifting, print production, branding, and merchandising.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <button type="button" class="filter-btn is-active" data-gallery-filter="All">All</button>
+          <button type="button" class="filter-btn" data-gallery-filter="Corporate Gifting">Corporate Gifting</button>
+          <button type="button" class="filter-btn" data-gallery-filter="Print Production">Print Production</button>
+          <button type="button" class="filter-btn" data-gallery-filter="Branding">Branding</button>
+          <button type="button" class="filter-btn" data-gallery-filter="Merchandise">Merchandise</button>
+          <button type="button" class="filter-btn" data-gallery-filter="Corporate Events">Corporate Events</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item" data-gallery-cat="Corporate Gifting"><img src="assets/images/services/gifting.png" alt="Executive Gift Hamper" /><div class="gallery-item__overlay"><span>Corporate Gifting</span><h3>Executive Gift Hamper</h3></div></div>
+          <div class="gallery-item" data-gallery-cat="Print Production"><img src="assets/images/services/printing.png" alt="Business Stationery" /><div class="gallery-item__overlay"><span>Print Production</span><h3>Business Stationery &amp; Diaries</h3></div></div>
+          <div class="gallery-item" data-gallery-cat="Merchandise"><img src="assets/images/services/merchandising.png" alt="Corporate Merchandise" /><div class="gallery-item__overlay"><span>Merchandise</span><h3>Apparel, Tote &amp; Drinkware</h3></div></div>
+          <div class="gallery-item" data-gallery-cat="Branding"><img src="assets/images/services/branding.png" alt="Event Branding" /><div class="gallery-item__overlay"><span>Branding</span><h3>Event Display &amp; Packaging</h3></div></div>
+          <div class="gallery-item" data-gallery-cat="Corporate Events"><img src="assets/images/products/notebook-bottle-set.png" alt="Conference Welcome Kit" /><div class="gallery-item__overlay"><span>Corporate Events</span><h3>Conference Welcome Set</h3></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="gallery-lightbox" class="modal" role="dialog" aria-modal="true" aria-label="Gallery Lightbox">
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog" style="max-width:760px;">
+      <button type="button" class="modal__close" data-modal-close aria-label="Close lightbox">&times;</button>
+      <img data-lb-img src="" alt="" style="width:100%;border-radius:var(--radius-md);margin-bottom:1rem;" />
+      <span class="eyebrow" data-lb-cat style="margin-bottom:0.25rem;"></span>
+      <h3 data-lb-title></h3>
+      <div class="lightbox-nav">
+        <button type="button" class="lightbox-btn" data-lb-prev>&larr; Previous</button>
+        <button type="button" class="lightbox-btn" data-lb-next>Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom"><p>&copy; <span data-year>2026</span> SND Impressions. All rights reserved.</p><div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms &amp; Conditions</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script><script src="assets/js/navigation.js" defer></script><script src="assets/js/gallery.js" defer></script>
+</body>
+</html>

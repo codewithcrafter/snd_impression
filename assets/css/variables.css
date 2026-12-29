@@ -1,0 +1,82 @@
+/* ==========================================================================
+   SND IMPRESSIONS — Design System & CSS Custom Properties
+   ========================================================================== */
+
+:root {
+  /* Brand Colour Palette */
+  --color-primary: #101828;        /* Midnight Navy */
+  --color-primary-light: #1D2939;  /* Slate Navy */
+  --color-primary-dark: #0A0F1A;   /* Deep Navy */
+  --color-accent: #FF632F;         /* Vibrant Orange */
+  --color-accent-hover: #E54E1B;   /* Deep Orange */
+  --color-accent-soft: rgba(255, 99, 47, 0.1);
+  --color-secondary: #F8F6F1;      /* Warm Ivory */
+  --color-secondary-dark: #EFECE4; /* Warm Sand */
+  --color-dark: #111111;           /* Dark Text */
+  --color-white: #FFFFFF;          /* Pure White */
+  --color-muted: #667085;          /* Muted Text */
+  --color-muted-light: #98A2B3;    /* Light Muted */
+  --color-border: #E4E7EC;         /* Subtle Border */
+  --color-border-dark: rgba(255, 255, 255, 0.12);
+  --color-success: #12B76A;
+  --color-error: #F04438;
+  --color-warning: #F79009;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --text-sm: clamp(0.875rem, 0.82rem + 0.25vw, 1rem);
+  --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 1vw, 2.25rem);
+  --text-3xl: clamp(2rem, 1.6rem + 1.8vw, 3rem);
+  --text-4xl: clamp(2.5rem, 1.9rem + 2.8vw, 4.25rem);
+  --text-hero: clamp(2.75rem, 2rem + 3.5vw, 5.25rem);
+
+  /* Spacing Scale */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 8rem;
+
+  /* Layout */
+  --container-max: 1360px;
+  --container-narrow: 960px;
+  --header-height: 84px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 8px 24px -4px rgba(16, 24, 40, 0.08), 0 2px 6px -1px rgba(16, 24, 40, 0.04);
+  --shadow-lg: 0 20px 48px -12px rgba(16, 24, 40, 0.14);
+  --shadow-accent: 0 12px 28px -6px rgba(255, 99, 47, 0.32);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 320ms var(--ease-out);
+  --transition-slow: 560ms var(--ease-out);
+
+  /* Z-index Layers */
+  --z-base: 1;
+  --z-dropdown: 50;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-floating: 250;
+}

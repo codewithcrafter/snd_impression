@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Production sitemap URL will be added once the official domain is confirmed.

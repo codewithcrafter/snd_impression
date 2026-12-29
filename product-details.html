@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | SND Impressions</title>
+  <meta name="description" content="Detailed specifications and customisation options for SND Impressions corporate products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-logo__mark">S</span><span class="brand-logo__text">SND <span>IMPRESSIONS</span></span></a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="corporate-printing.html" class="nav-link">Solutions</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link is-active">Products</a></li>
+          <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li class="nav-item"><a href="clients.html" class="nav-link">Our Clients</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="request-quote.html" class="btn btn--primary btn--sm">Request a Quote</a>
+      </nav>
+      <button type="button" class="mobile-toggle" aria-label="Open Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" id="product-detail-root">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="breadcrumbs__sep">/</span>
+          <a href="products.html">Products</a><span class="breadcrumbs__sep">/</span>
+          <span id="pd-breadcrumb-title">Product Details</span>
+        </nav>
+
+        <div class="product-detail-grid">
+          <div>
+            <div class="product-gallery__main">
+              <img id="pd-main-img" src="assets/images/products/notebook-bottle-set.png" alt="Product" />
+            </div>
+            <div id="pd-thumbs" class="product-gallery__thumbs"></div>
+          </div>
+
+          <div>
+            <span id="pd-category" class="eyebrow">Category</span>
+            <h1 id="pd-title" style="font-size: var(--text-3xl);">Product Title</h1>
+            <p id="pd-description" style="margin-top: 1rem;"></p>
+
+            <h2 style="font-size: 1.125rem; margin-top: 1.75rem;">Specifications</h2>
+            <table class="specs-table">
+              <tbody id="pd-specs"></tbody>
+            </table>
+
+            <h2 style="font-size: 1.125rem; margin-bottom: 0.75rem;">Customisation Options</h2>
+            <div id="pd-custom-options" style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem;"></div>
+
+            <div class="form-group" style="max-width: 240px; margin-bottom: 1.5rem;">
+              <label for="pd-qty" class="form-label">Estimated Quantity</label>
+              <input type="number" id="pd-qty" class="form-control" min="1" placeholder="e.g. 100" />
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.875rem;">
+              <a id="pd-quote-btn" href="request-quote.html" class="btn btn--primary">Request a Quote</a>
+              <a id="pd-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">WhatsApp Enquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="container">
+        <div class="section-header"><div class="section-header__copy"><span class="eyebrow">More Options</span><h2>Related Products</h2></div></div>
+        <div id="pd-related-grid" class="products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom"><p>&copy; <span data-year>2026</span> SND Impressions. All rights reserved.</p><div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms &amp; Conditions</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/products-data.js" defer></script><script src="assets/js/main.js" defer></script><script src="assets/js/navigation.js" defer></script><script src="assets/js/product-details.js" defer></script>
+</body>
+</html>

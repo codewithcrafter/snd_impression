@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request a Quote | SND Impressions</title>
+  <meta name="description" content="Request a B2B quotation for corporate printing, corporate gifting, merchandising, or branding solutions from SND Impressions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo"><span class="brand-logo__mark">S</span><span class="brand-logo__text">SND <span>IMPRESSIONS</span></span></a>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item nav-item--has-mega"><a href="corporate-printing.html" class="nav-link">Solutions</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li class="nav-item"><a href="clients.html" class="nav-link">Our Clients</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <a href="request-quote.html" class="btn btn--primary btn--sm">Request a Quote</a>
+      </nav>
+      <button type="button" class="mobile-toggle" aria-label="Open Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs"><a href="index.html">Home</a><span class="breadcrumbs__sep">/</span><span>Request a Quote</span></nav>
+        <h1>Request a B2B Quotation</h1>
+        <p class="page-hero__desc">Share your requirements below. You can validate your enquiry and send it directly to our team via WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <form id="quote-form" action="#" method="post" enctype="multipart/form-data" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="quote-name" class="form-label">Full Name *</label>
+              <input type="text" id="quote-name" name="full_name" class="form-control" required />
+              <span class="form-error" data-error-for="quote-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="quote-company" class="form-label">Company Name *</label>
+              <input type="text" id="quote-company" name="company_name" class="form-control" required />
+              <span class="form-error" data-error-for="quote-company"></span>
+            </div>
+            <div class="form-group">
+              <label for="quote-designation" class="form-label">Designation</label>
+              <input type="text" id="quote-designation" name="designation" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label for="quote-email" class="form-label">Email Address *</label>
+              <input type="email" id="quote-email" name="email" class="form-control" required />
+              <span class="form-error" data-error-for="quote-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="quote-phone" class="form-label">Phone Number *</label>
+              <input type="tel" id="quote-phone" name="phone" class="form-control" required />
+              <span class="form-error" data-error-for="quote-phone"></span>
+            </div>
+            <div class="form-group">
+              <label for="quote-category" class="form-label">Product or Service Category *</label>
+              <select id="quote-category" name="category" class="form-control" required>
+                <option value="">Select a category</option>
+                <option value="Corporate Gifts">Corporate Gifts</option>
+                <option value="Printing">Printing</option>
+                <option value="Merchandise">Merchandise</option>
+                <option value="Promotional Products">Promotional Products</option>
+                <option value="Gift Hampers">Gift Hampers</option>
+              </select>
+              <span class="form-error" data-error-for="quote-category"></span>
+            </div>
+            <div class="form-group">
+              <label for="quote-product" class="form-label">Product Name</label>
+              <input type="text" id="quote-product" name="product_name" class="form-control" placeholder="e.g. Customised Executive Notebooks" />
+            </div>
+            <div class="form-group">
+              <label for="quote-qty" class="form-label">Required Quantity *</label>
+              <input type="number" id="quote-qty" name="quantity" class="form-control" min="1" required />
+              <span class="form-error" data-error-for="quote-qty"></span>
+            </div>
+            <div class="form-group">
+              <label for="quote-budget" class="form-label">Estimated Budget</label>
+              <input type="text" id="quote-budget" name="budget" class="form-control" placeholder="Optional" />
+            </div>
+            <div class="form-group">
+              <label for="quote-date" class="form-label">Expected Delivery Date</label>
+              <input type="date" id="quote-date" name="delivery_date" class="form-control" />
+            </div>
+            <div class="form-group form-group--full">
+              <label for="quote-custom" class="form-label">Customisation Requirements</label>
+              <input type="text" id="quote-custom" name="customisation" class="form-control" placeholder="Logo printing, debossing, custom packaging, etc." />
+            </div>
+            <div class="form-group form-group--full">
+              <label for="quote-notes" class="form-label">Additional Message</label>
+              <textarea id="quote-notes" name="message" rows="4" class="form-control"></textarea>
+            </div>
+            <div class="form-group form-group--full">
+              <label for="quote-file" class="form-label">Reference File Upload (Logo / Artwork)</label>
+              <input type="file" id="quote-file" name="reference_file" class="form-control" />
+            </div>
+            <div class="form-group form-group--full">
+              <label style="display: flex; align-items: flex-start; gap: 0.625rem; cursor: pointer;">
+                <input type="checkbox" id="quote-consent" required style="margin-top: 0.25rem;" />
+                <span style="font-size: 0.9rem; color: var(--color-muted);">I agree to share these details with SND Impressions for the purpose of preparing a quotation. *</span>
+              </label>
+              <span class="form-error" data-error-for="quote-consent"></span>
+            </div>
+          </div>
+
+          <div id="quote-status" hidden style="margin-top: 1.5rem; padding: 1.25rem; border-radius: var(--radius-sm); background-color: var(--color-secondary); border: 1px solid var(--color-primary);"></div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem;">
+            <button type="submit" class="btn btn--primary">Validate &amp; Submit Enquiry</button>
+            <button type="button" id="quote-whatsapp-btn" class="btn btn--whatsapp">Send via WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom"><p>&copy; <span data-year>2026</span> SND Impressions. All rights reserved.</p><div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-conditions.html">Terms &amp; Conditions</a></div></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script><script src="assets/js/navigation.js" defer></script><script src="assets/js/forms.js" defer></script>
+</body>
+</html>
